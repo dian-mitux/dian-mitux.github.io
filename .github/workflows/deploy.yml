@@ -37,7 +37,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir _site
-          cp -R src/index.html src/assets src/data _site/
+          cp -R src/index.html src/building-with-grok.html src/assets src/data _site/
 
       - id: upload
         uses: actions/upload-pages-artifact@v3
